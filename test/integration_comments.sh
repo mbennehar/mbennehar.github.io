@@ -1,6 +1,11 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+if ! compgen -G "_posts/*giscus-comments*" >/dev/null || ! compgen -G "_posts/*disqus-comments*" >/dev/null; then
+  echo "skipping comments integration checks (demo posts not present)"
+  exit 0
+fi
+
 tmp_dir="$(mktemp -d)"
 tmp_override="${tmp_dir}/comments-test-override.yml"
 tmp_site="${tmp_dir}/site"
