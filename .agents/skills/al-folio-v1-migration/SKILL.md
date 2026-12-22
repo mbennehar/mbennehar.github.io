@@ -1,3 +1,8 @@
+---
+name: al-folio-v1-migration
+description: Migrate an existing customized al-folio fork to v1.x, preserve site-owned content and intentional overrides, and audit override drift.
+---
+
 # al-folio v1 Migration
 
 Use this skill when a user asks an agent to migrate an existing customized al-folio fork to v1.x.
