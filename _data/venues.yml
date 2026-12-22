@@ -1,0 +1,45 @@
+"CVPR":
+  url: https://cvpr.thecvf.com/
+  color: "#0076df"
+
+"ICCV":
+  url: https://iccv.thecvf.com/
+  color: "#1a5fb4"
+
+"ECCV":
+  url: https://eccv.ecva.net/
+  color: "#26a269"
+
+"IROS":
+  url: https://www.iros.org/
+  color: "#e66100"
+
+"ICRA":
+  url: https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra
+  color: "#c01c28"
+
+"3DV":
+  url: https://3dvconf.github.io/
+  color: "#865e3c"
+
+"RA-L":
+  url: https://www.ieee-ras.org/publications/ra-l
+  color: "#9141ac"
+
+"IJC":
+  url: https://www.tandfonline.com/toc/tcon20/current
+  color: "#3584e4"
+
+"Frontiers":
+  url: https://www.frontiersin.org/journals/robotics-and-ai
+  color: "#ed333b"
+
+"Preprint":
+  color: "#63452c"
+
+"Patent":
+  color: "#5e5c64"
+
+"BMVC":
+  url: https://bmvc2026.org/
+  color: "#5c3566"
