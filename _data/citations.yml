@@ -1,143 +1,147 @@
 metadata:
-  last_updated: '2026-10-05'
+  last_updated: '2026-12-22'
 papers:
-  0jLPiLYAAAAJ:4TOpqqG69KYC:
-    citations: 93
-    title: "SWAG: Splatting in the Wild images with Appearance-conditioned Gaussians"
-    year: '2024'
-  0jLPiLYAAAAJ:KlAtU1dfN6UC:
-    citations: 85
-    title: "CROSSFIRE: Camera Relocalization On Self-Supervised Features from an Implicit Representation"
-    year: '2023'
   0jLPiLYAAAAJ:0EnyYjriUFMC:
     citations: 43
-    title: "A new RISE-based adaptive control of PKMs: design, stability analysis and experiments"
+    title: 'A new RISE-based adaptive control of PKMs: design, stability analysis and experiments'
     year: '2018'
-  0jLPiLYAAAAJ:YOwf2qJgpHMC:
-    citations: 35
-    title: "SOAC: Spatio-Temporal Overlap-Aware Multi-Sensor Calibration using Neural Radiance Fields"
-    year: '2024'
-  0jLPiLYAAAAJ:8k81kl-MbHgC:
-    citations: 30
-    title: "A novel adaptive terminal sliding mode control for parallel manipulators: Design and real-time experiments"
-    year: '2017'
-  0jLPiLYAAAAJ:Zph67rFs4hoC:
-    citations: 29
-    title: "MOISST: Multimodal Optimization of Implicit Scene for SpatioTemporal calibration"
-    year: '2023'
-  0jLPiLYAAAAJ:M3ejUd6NZC8C:
-    citations: 27
-    title: "3DGS-Calib: 3D Gaussian Splatting for Multimodal SpatioTemporal Calibration"
-    year: '2024'
-  0jLPiLYAAAAJ:LkGwnXOMwfcC:
-    citations: 25
-    title: "A new extension of desired compensation adaptive control and its real-time application to redundantly actuated PKMs"
-    year: '2014'
-  0jLPiLYAAAAJ:_kc_bZDykSQC:
-    citations: 23
-    title: "RoDUS: Robust Decomposition of Static and Dynamic Elements in Urban Scenes"
-    year: '2024'
-  0jLPiLYAAAAJ:aqlVkmm33-oC:
-    citations: 21
-    title: "PlaNeRF: SVD Unsupervised 3D Plane Regularization for NeRF Large-Scale Urban Scene Reconstruction"
-    year: '2024'
-  0jLPiLYAAAAJ:Se3iqnhoufwC:
-    citations: 21
-    title: "Extended Model-Based Feedforward Compensation in L1 Adaptive Control for Mechanical Manipulators: Design and Experiments"
-    year: '2015'
-  0jLPiLYAAAAJ:_FxGoFyzp5QC:
-    citations: 21
-    title: "A novel rise-based adaptive feedforward controller for redundantly actuated parallel manipulators"
-    year: '2014'
-  0jLPiLYAAAAJ:roLk4NBRz8UC:
-    citations: 20
-    title: "L1 adaptive control of parallel kinematic manipulators: Design and real-time experiments"
-    year: '2015'
-  0jLPiLYAAAAJ:UebtZRa9Y70C:
-    citations: 19
-    title: "A new revised desired compensation adaptive control for enhanced tracking: application to RA-PKMs"
-    year: '2016'
-  0jLPiLYAAAAJ:u5HHmVD_uO8C:
-    citations: 17
-    title: "Partial human data in design of human-like walking control in humanoid robotics"
-    year: '2012'
-  0jLPiLYAAAAJ:hqOjcs7Dif8C:
-    citations: 15
-    title: "Some contributions to nonlinear adaptive control of PKMs: from design to real-time experiments"
-    year: '2015'
-  0jLPiLYAAAAJ:QIV2ME_5wuYC:
-    citations: 5
-    title: "ViiNeuS: Volumetric Initialization for Implicit Neural Surface reconstruction of urban scenes with limited image overlap"
-    year: '2025'
-  0jLPiLYAAAAJ:7PzlFSSx8tAC:
-    citations: 5
-    title: "Pose optimization for autonomous driving datasets using neural rendering models"
-    year: '2025'
-  0jLPiLYAAAAJ:5nxA0vEk-isC:
-    citations: 4
-    title: "Adaptive Control of Parallel Manipulators: Design and Real-Time Experiments"
-    year: '2016'
-  0jLPiLYAAAAJ:dhFuZR0502QC:
-    citations: 3
-    title: "Pointmap-conditioned diffusion for consistent novel view synthesis"
-    year: '2025'
-  0jLPiLYAAAAJ:ZeXyd9-uunAC:
-    citations: 2
-    title: "SAIL: Self-supervised albedo estimation from real images with a latent diffusion model"
-    year: '2025'
   0jLPiLYAAAAJ:3fE2CSJIrl8C:
     citations: 2
-    title: "Control of Redundantly Actuated PKMs for Closed-Shape Trajectories Tracking with Real-Time Experiments"
+    title: Control of Redundantly Actuated PKMs for Closed-Shape Trajectories Tracking with Real-Time Experiments
     year: '2017'
-  0jLPiLYAAAAJ:ufrVoPGSRksC:
-    citations: 2
-    title: "Continuous closed form trajectories generation and control of redundantly actuated parallel kinematic manipulators"
-    year: '2014'
-  0jLPiLYAAAAJ:HDshCWvjkbEC:
+  0jLPiLYAAAAJ:4DMP91E08xMC:
     citations: 1
-    title: "J-NeuS: Joint field optimization for Neural Surface reconstruction in urban scenes with limited image overlap"
-    year: '2026'
-  0jLPiLYAAAAJ:iH-uZ7U-co4C:
+    title: Sensor apparatus with multiple sensors for moving agent
+    year: '2024'
+  0jLPiLYAAAAJ:4TOpqqG69KYC:
+    citations: 105
+    title: 'Swag: Splatting in the wild images with appearance-conditioned gaussians'
+    year: '2024'
+  0jLPiLYAAAAJ:5nxA0vEk-isC:
+    citations: 4
+    title: 'Adaptive Control of Parallel Manipulators: Design and Real-Time Experiments'
+    year: '2016'
+  0jLPiLYAAAAJ:7PzlFSSx8tAC:
+    citations: 5
+    title: Pose optimization for autonomous driving datasets using neural rendering models
+    year: '2025'
+  0jLPiLYAAAAJ:8k81kl-MbHgC:
+    citations: 30
+    title: 'A novel adaptive terminal sliding mode control for parallel manipulators: Design and real-time experiments'
+    year: '2017'
+  0jLPiLYAAAAJ:9ZlFYXVOiuMC:
     citations: 0
-    title: "Refining Ground Truth Poses in Autonomous Driving Datasets Via Neural Rendering"
-    year: '2026'
-  0jLPiLYAAAAJ:r0BpntZqJG4C:
-    citations: 0
-    title: "HELIOS: From midnight to noon, continuous outdoor urban scene relighting"
-    year: '2026'
-  0jLPiLYAAAAJ:RHpTSmoSYBkC:
-    citations: 0
-    title: "Cyclone: Diffusion Model for Cycle-Consistent Weather Editing from Unpaired Driving Data"
-    year: '2026'
-  0jLPiLYAAAAJ:_Qo2XoVZTnwC:
-    citations: 0
-    title: "DrivingVoxels: Compositional Sparse Voxel Rasterization for Dynamic Driving Scene Reconstruction"
-    year: '2026'
-  0jLPiLYAAAAJ:R3hNpaxXUhUC:
-    citations: 0
-    title: "SEM-ROVER: Semantic Voxel-Guided Diffusion for Large-Scale Driving Scene Generation"
-    year: '2026'
-  0jLPiLYAAAAJ:TQgYirikUcIC:
-    citations: 0
-    title: "LESV: Language Embedded Sparse Voxel Fusion for Open-Vocabulary 3D Scene Understanding"
-    year: '2026'
-  0jLPiLYAAAAJ:e5wmG9Sq2KIC:
-    citations: 0
-    title: "Geometrically accurate implicit scene representation"
+    title: 'CoStruction: Conjoint radiance field optimization for urban scene reconStruction with limited image overlap.'
+    year: '2025'
+  0jLPiLYAAAAJ:HDshCWvjkbEC:
+    citations: 2
+    title: 'J-NeuS: Joint field optimization for Neural Surface reconstruction in urban scenes with limited image overlap'
     year: '2026'
   0jLPiLYAAAAJ:IWHjjKOFINEC:
     citations: 0
-    title: "LIDAR-Camera System"
+    title: LIDAR-Camera System
     year: '2025'
+  0jLPiLYAAAAJ:KlAtU1dfN6UC:
+    citations: 99
+    title: 'Crossfire: Camera relocalization on self-supervised features from an implicit representation'
+    year: '2023'
   0jLPiLYAAAAJ:L8Ckcad2t8MC:
     citations: 0
-    title: "Vision-Based Perception System"
+    title: Vision-Based Perception System
     year: '2025'
-  0jLPiLYAAAAJ:9ZlFYXVOiuMC:
-    citations: 0
-    title: "CoStruction: Conjoint radiance field optimization for urban scene reconStruction with limited image overlap"
-    year: '2025'
-  0jLPiLYAAAAJ:4DMP91E08xMC:
-    citations: 0
-    title: "Sensor apparatus with multiple sensors for moving agent"
+  0jLPiLYAAAAJ:LkGwnXOMwfcC:
+    citations: 25
+    title: A new extension of desired compensation adaptive control and its real-time application to redundantly actuated PKMs
+    year: '2014'
+  0jLPiLYAAAAJ:M3ejUd6NZC8C:
+    citations: 33
+    title: '3dgs-calib: 3d gaussian splatting for multimodal spatiotemporal calibration'
     year: '2024'
+  0jLPiLYAAAAJ:QIV2ME_5wuYC:
+    citations: 8
+    title: 'ViiNeuS: Volumetric Initialization for Implicit Neural Surface reconstruction of urban scenes with limited image overlap'
+    year: '2025'
+  0jLPiLYAAAAJ:R3hNpaxXUhUC:
+    citations: 0
+    title: 'SEM-ROVER: Semantic Voxel-Guided Diffusion for Large-Scale Driving Scene Generation'
+    year: '2026'
+  0jLPiLYAAAAJ:RHpTSmoSYBkC:
+    citations: 1
+    title: 'Cyclone: Diffusion Model for Cycle-Consistent Weather Editing from Unpaired Driving Data'
+    year: '2026'
+  0jLPiLYAAAAJ:Se3iqnhoufwC:
+    citations: 21
+    title: "Extended Model-Based Feedforward Compensation in \u21121 Adaptive Control for Mechanical Manipulators: Design and Experiments"
+    year: '2015'
+  0jLPiLYAAAAJ:TFP_iSt0sucC:
+    citations: 0
+    title: 'JUMEAU: Joint Diffusion for Map-Ego Alignment in Urban Scene Generation'
+    year: '2026'
+  0jLPiLYAAAAJ:TQgYirikUcIC:
+    citations: 2
+    title: 'LESV: Language Embedded Sparse Voxel Fusion for Open-Vocabulary 3D Scene Understanding'
+    year: '2026'
+  0jLPiLYAAAAJ:UebtZRa9Y70C:
+    citations: 19
+    title: 'A new revised desired compensation adaptive control for enhanced tracking: application to RA-PKMs'
+    year: '2016'
+  0jLPiLYAAAAJ:YOwf2qJgpHMC:
+    citations: 43
+    title: 'Soac: Spatio-temporal overlap-aware multi-sensor calibration using neural radiance fields'
+    year: '2024'
+  0jLPiLYAAAAJ:ZeXyd9-uunAC:
+    citations: 2
+    title: 'Sail: Self-supervised albedo estimation from real images with a latent diffusion model'
+    year: '2025'
+  0jLPiLYAAAAJ:Zph67rFs4hoC:
+    citations: 33
+    title: 'Moisst: Multimodal optimization of implicit scene for spatiotemporal calibration'
+    year: '2023'
+  0jLPiLYAAAAJ:_FxGoFyzp5QC:
+    citations: 21
+    title: A novel rise-based adaptive feedforward controller for redundantly actuated parallel manipulators
+    year: '2014'
+  0jLPiLYAAAAJ:_Qo2XoVZTnwC:
+    citations: 0
+    title: 'DrivingVoxels: Compositional Sparse Voxel Rasterization for Dynamic Driving Scene Reconstruction'
+    year: '2026'
+  0jLPiLYAAAAJ:_kc_bZDykSQC:
+    citations: 23
+    title: 'Rodus: Robust decomposition of static and dynamic elements in urban scenes'
+    year: '2024'
+  0jLPiLYAAAAJ:aqlVkmm33-oC:
+    citations: 21
+    title: 'Planerf: Svd unsupervised 3d plane regularization for nerf large-scale urban scene reconstruction'
+    year: '2024'
+  0jLPiLYAAAAJ:dhFuZR0502QC:
+    citations: 5
+    title: Pointmap-conditioned diffusion for consistent novel view synthesis
+    year: '2025'
+  0jLPiLYAAAAJ:e5wmG9Sq2KIC:
+    citations: 0
+    title: Geometrically accurate implicit scene representation
+    year: '2026'
+  0jLPiLYAAAAJ:hqOjcs7Dif8C:
+    citations: 15
+    title: 'Some contributions to nonlinear adaptive control of PKMs: from design to real-time experiments'
+    year: '2015'
+  0jLPiLYAAAAJ:iH-uZ7U-co4C:
+    citations: 1
+    title: Refining ground truth poses in autonomous driving datasets via neural rendering
+    year: '2026'
+  0jLPiLYAAAAJ:r0BpntZqJG4C:
+    citations: 0
+    title: 'HELIOS: From midnight to noon, continuous outdoor urban scene relighting'
+    year: '2026'
+  0jLPiLYAAAAJ:roLk4NBRz8UC:
+    citations: 20
+    title: "\u21121adaptive control of parallel kinematic manipulators: Design and real-time experiments"
+    year: '2015'
+  0jLPiLYAAAAJ:u5HHmVD_uO8C:
+    citations: 17
+    title: Partial human data in design of human-like walking control in humanoid robotics
+    year: '2012'
+  0jLPiLYAAAAJ:ufrVoPGSRksC:
+    citations: 2
+    title: Continuous closed form trajectories generation and control of redundantly actuated parallel kinematic manipulators
+    year: '2014'

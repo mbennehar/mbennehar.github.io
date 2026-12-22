@@ -7,19 +7,23 @@ on:
     - cron: "0 0 * * 5" # Friday
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   update-citations:
     runs-on: ubuntu-latest
+    outputs:
+      updated: ${{ steps.compare.outputs.updated }}
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-      # See docs/CUSTOMIZE.md for details on how to set up PAT for triggering subsequent workflows
-      #        with:
-      #          token: ${{ secrets.PAT }}
+        with:
+          ref: ${{ github.ref }}
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
           python-version: "3.13"
 
@@ -75,12 +79,15 @@ jobs:
           fi
 
       - name: Report citations.yml change in summary
+        id: compare
         run: |
           echo "📋 Comparing citation file hashes..."
           if [ "${{ steps.before.outputs.sha_before }}" != "${{ steps.after.outputs.sha_after }}" ]; then
+            echo "updated=true" >> $GITHUB_OUTPUT
             echo "✅ _data/citations.yml was updated."
             echo "✅ _data/citations.yml was updated." >> $GITHUB_STEP_SUMMARY
           else
+            echo "updated=false" >> $GITHUB_OUTPUT
             echo "ℹ️ _data/citations.yml was not changed."
             echo "ℹ️ _data/citations.yml was not changed." >> $GITHUB_STEP_SUMMARY
           fi
@@ -99,3 +106,12 @@ jobs:
             git commit -m "Update Google Scholar citations"
             git push
           )
+
+  deploy:
+    needs: update-citations
+    if: needs.update-citations.outputs.updated == 'true'
+    permissions:
+      contents: write
+    uses: ./.github/workflows/deploy.yml
+    with:
+      ref: ${{ github.ref }}
